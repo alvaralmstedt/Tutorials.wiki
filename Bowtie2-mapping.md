@@ -21,32 +21,32 @@ qsub -q <nodename> -cwd yourbowtiescript.sh -pe mpich <number of cores/slots>
 Where the queue can be node0 or high_mem, for example. Also, -cwd means run from current working directory and the script where the bowtie2-runs were placed is called yourbowtiescript.sh. An example of a script is below:
 
     #!/bin/sh
-    echo `hostname`
+    echo hostname`
     date
     echo "Running bowtie2 mapping"
 
     bowtie2 -x consensus -1 ../1_141018_BC4GVLACXX_P1354_101_1.fastq -2 ../1_141018_BC4GVLACXX_P1354_101_2.fastq -S P1354.sam --no-unal
 
-bowtie2 -x consensus -1 ../1_141018_BC4GVLACXX_P1355_101_1.fastq -2 ../1_141018_BC4GVLACXX_P1355_101_2.fastq -S P1355.sam --no-unal
+    bowtie2 -x consensus -1 ../1_141018_BC4GVLACXX_P1355_101_1.fastq -2 ../1_141018_BC4GVLACXX_P1355_101_2.fastq -S P1355.sam --no-unal
 
-bowtie2 -x consensus -1 ../illumina_150Pair_Fw.fastq -2 ../illumina_150Pair_Rev.fastq -S 150Pair.sam --no-unal
+    bowtie2 -x consensus -1 ../illumina_150Pair_Fw.fastq -2 ../illumina_150Pair_Rev.fastq -S 150Pair.sam --no-unal
 
-bowtie2 -x consensus -1 ../illumina_300Pair_Fw.fastq -2 ../illumina_300Pair_Rev.fastq -S 300Pair.sam --no-unal
+    bowtie2 -x consensus -1 ../illumina_300Pair_Fw.fastq -2 ../illumina_300Pair_Rev.fastq -S 300Pair.sam --no-unal
 
-bowtie2 -x consensus -1 ../illumina_650Pair_Fw.fastq -2 ../illumina_650Pair_Rev.fastq -S 650Pair.sam --no-unal
+    bowtie2 -x consensus -1 ../illumina_650Pair_Fw.fastq -2 ../illumina_650Pair_Rev.fastq -S 650Pair.sam --no-unal
 
-bowtie2 -x polished -1 ../1_141018_BC4GVLACXX_P1354_101_1.fastq -2 ../1_141018_BC4GVLACXX_P1354_101_2.fastq -S P1354.sam --no-unal
+    bowtie2 -x polished -1 ../1_141018_BC4GVLACXX_P1354_101_1.fastq -2 ../1_141018_BC4GVLACXX_P1354_101_2.fastq -S P1354.sam --no-unal
 
-bowtie2 -x polished -1 ../1_141018_BC4GVLACXX_P1355_101_1.fastq -2 ../1_141018_BC4GVLACXX_P1355_101_2.fastq -S P1355.sam --no-unal
+    bowtie2 -x polished -1 ../1_141018_BC4GVLACXX_P1355_101_1.fastq -2 ../1_141018_BC4GVLACXX_P1355_101_2.fastq -S P1355.sam --no-unal
 
-bowtie2 -x polished -1 ../illumina_150Pair_Fw.fastq -2 ../illumina_150Pair_Rev.fastq -S 150Pair.sam --no-unal
+    bowtie2 -x polished -1 ../illumina_150Pair_Fw.fastq -2 ../illumina_150Pair_Rev.fastq -S 150Pair.sam --no-unal
 
-bowtie2 -x polished -1 ../illumina_300Pair_Fw.fastq -2 ../illumina_300Pair_Rev.fastq -S 300Pair.sam --no-unal
+    bowtie2 -x polished -1 ../illumina_300Pair_Fw.fastq -2 ../illumina_300Pair_Rev.fastq -S 300Pair.sam --no-unal
 
-bowtie2 -x polished -1 ../illumina_650Pair_Fw.fastq -2 ../illumina_650Pair_Rev.fastq -S 650Pair.sam --no-unal
+    bowtie2 -x polished -1 ../illumina_650Pair_Fw.fastq -2 ../illumina_650Pair_Rev.fastq -S 650Pair.sam --no-unal
 
-date
-echo "Finished running bowtie2 mapping"
+    date
+    echo "Finished running bowtie2 mapping"
 
 
 After bowtie is finished there will be one *.sam file for each run.
