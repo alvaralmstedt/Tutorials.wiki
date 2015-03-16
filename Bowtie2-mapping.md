@@ -54,7 +54,7 @@ To save some space these files can be converted to the binary .bam format using 
 
     samtools view -Sb input.sam > output.bam
 
-After conversion, the bam-files can be sorted (needed for many viewing software). Use the -n flag to sort by name if that is what you need (Tablet viewer likes this):
+After conversion, the bam-files can be sorted (needed for many viewing software). Use the -n flag (for Tablet Viewer) to sort by name if that is what you need:
 
     samtools sort input.bam output_sorted.bam
 
