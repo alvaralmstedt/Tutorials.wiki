@@ -14,7 +14,7 @@ To then run the bowtie2 analysis, you need to declare the database, forward and 
 
     bowtie2 -x dbname -1 <forward read file> -2 <reverse read file> -S <outputfile.sam> --no-unal
 
-Alternatively, if you for example instead of having paired reads in fastq format have unpaired reads in fasta format, the command would be:
+Alternately, if you for example instead of having paired reads in fastq format have unpaired reads in fasta format, the command would be (-f for fasta and -U for Unpaired):
 
     bowtie2 -f -x dbname -U <reads> -S <outputfile.sam> --no-unal
 
