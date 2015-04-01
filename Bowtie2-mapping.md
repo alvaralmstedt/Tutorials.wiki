@@ -10,7 +10,7 @@ First, you have to build a database, similar to how blast works. This is done by
 
 This will build a database for the "file.fasta" file with the prefix "dbname". 
 
-To then run the bowtie2 analysis, you need to declare the database, forward and reverse libraries and what type of output (-S for .sam file). If you want to use multiple cores per analysis, use the -p >><<number of cores>> flag. You can also added an argument to disregard unaligned reads to save space. The command for the running the bowtie2 mapping analysis is:
+To then run the bowtie2 analysis, you need to declare the database, forward and reverse libraries and what type of output (-S for .sam file). If you want to use multiple cores per analysis, use the `-p <number of cores>` flag. You can also added an argument to disregard unaligned reads to save space. The command for the running the bowtie2 mapping analysis is:
 
     bowtie2 -x dbname -1 <forward read file> -2 <reverse read file> -S <outputfile.sam> --no-unal
 
