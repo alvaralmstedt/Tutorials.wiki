@@ -37,7 +37,7 @@ Anyway, you are now ready to enter the command to start the setup step:
 
     Jelly.py setup <jellyprotocol.xml>
 
-This step should be quite fast. To get additional information about these steps, you can just add the `-h` tag instead of your protocol. After it is done, you can continue with the mapping step. Remember tha The following steps may take a little longer depending on your data, so you may want to start a screen with:
+This step should be quite fast. To get additional information about these steps, you can just add the `-h` tag instead of your protocol. After it is done, you can continue with the mapping step. Remember that the following steps may take a little longer depending on your data, so you may want to start a screen with:
 
     screen -S <screenname>
 
