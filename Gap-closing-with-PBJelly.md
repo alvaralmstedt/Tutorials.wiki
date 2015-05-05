@@ -57,7 +57,7 @@ Then, to finally assemble the gaps.
 
     Jelly.py assembly <jellyprotocol.xml>
 
-Note that you can add the `-x “--nproc=4”` command to run the assembly on 4 cores, as an example, if you need to.
+Note that you can add the `-x “--nproc=4”` flag to run the assembly on 4 cores, as an example, if you need to.
 To then collect all of the data you have generated into 3 files:
 
     Jelly.py output <jellyprotocol.xml>
