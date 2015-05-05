@@ -31,7 +31,7 @@ NOTE: if these reads are in .fasta format, they have to have a .qual file in the
 
 This may be located in some place like, for example `/usr/local/PBSuite_14.9.9/bin/fakeQuals.pl`. Check that the .qual files have been created.
 
-To make things a bit easier for yourself, you may want to add the `/bin` directory of PBSuite to your `$PATH`, so you don’t have to write the full path to `Jelly.py` for every step. Additionally, it is required that you source `setup.sh`, a script in the PBJelly-folder, before you start running PBJelly. Otherwise it won’t be able to find the required python modules that it needs. You can also add the contents of setup.sh  to your own `$PATH` to not have to do this after every time you log in.
+To make things a bit easier for yourself, you may want to add the `/bin` directory of PBSuite to your `$PATH`, so you don’t have to write the full path to `Jelly.py` for every step. Additionally, it is required that you `source setup.sh`, a script in the PBJelly-folder, before you start running PBJelly. Otherwise it won’t be able to find the required python modules that it needs. You can also add the contents of setup.sh  to your own `$PATH` to not have to do this after every time you log in.
 
 Anyway, you are now ready to enter the command to start the setup step:
 
