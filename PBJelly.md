@@ -1,5 +1,6 @@
 ### Command(s):
 Jelly.py
+fakeQuals.pl
 
 ### Installed in:
 
