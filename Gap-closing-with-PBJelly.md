@@ -1,6 +1,6 @@
 # PBJelly gapclosing
 
-PBJelly is a part of the PBSuite package of programs. PBJelly specifically tries to close or shrink gaps that may be present between contigs after scaffolding.
+PBJelly is a part of the PBSuite package of programs. PBJelly can be used to try to close or shrink gaps that may be present between contigs after scaffolding.
 
 The official documentation is availible at: http://sourceforge.net/p/pb-jelly/wiki/Home/
 
