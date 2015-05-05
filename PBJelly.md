@@ -1,6 +1,6 @@
 ### Command(s):
-Jelly.py
-fakeQuals.pl
+* Jelly.py
+* fakeQuals.pl
 
 ### Installed in:
 
