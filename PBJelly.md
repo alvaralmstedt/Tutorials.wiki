@@ -4,6 +4,7 @@
 
 ### Installed in:
 
+/usr/local/bin/PBSuite_15.2.20
 
 ### Notes:
 
