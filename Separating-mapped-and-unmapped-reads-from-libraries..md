@@ -30,5 +30,9 @@ etc..
 
 Do this for both forward and reverse for both mappers and non_mappers. And there you have it! Fastq files separated depending on whether they mapped to your reference or not.
 
+To see how many reads are in your resulting fastq files, you can grep for pluses in them:
+
+    grep -c "+" forward_non_mappers.fastq > read_count.txt
+
 If there is anything missing, feel free to add.
 /Alvar
