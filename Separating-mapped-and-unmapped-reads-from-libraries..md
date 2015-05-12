@@ -3,10 +3,12 @@ First, make sure you have mapped your reads against a reference sequence(s). To 
 When you have your sam/bam files, they need to be separated into two; one with the mapped reads and one with the unmapped reads. To do this, use the following two commands:
 
 If you have bam files:
+
     samtools view -F4 sample.bam > sample.mapped.sam
     samtools view -f4 sample.bam > sample.unmapped.sam
 
-Or if you have sam files: 
+Or if you have sam files:
+ 
     samtools view -S -F4 sample.sam > sample.mapped.sam
     samtools view -S -f4 sample.sam > sample.unmapped.sam
 
