@@ -6,4 +6,4 @@
 
 ### Notes:
 
-PhyloPhlAn is a tool made for creating microbial phylogenetic trees out of whole genome sequences.
+PhyloPhlAn is a tool made for creating microbial phylogenetic trees out of whole genome sequences. Note that PhyloPhlAn requires a multisequence amino acid file (.faa) as input.
