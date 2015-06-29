@@ -50,7 +50,7 @@ Your are now ready to to run the program. I recommend creating a script in the p
     #$ -j y
     #$ -S /bin/bash
 
-    /home/username/programs/nsegata-phylophlan-f2d78771d71d/phylophlan.py -i -t job_name --nproc $NSLOTS`
+    /home/username/programs/nsegata-phylophlan-f2d78771d71d/phylophlan.py -i -t job_name --nproc $NSLOTS
 
 Just modify the path and flags and job name to your needs. The report file will be located in the phylophlan directory named `stdout.txt`
 
