@@ -4,7 +4,7 @@ The official wiki, where you can find explanations of the flags etc., is availib
 
     https://bitbucket.org/nsegata/phylophlan/wiki/Home
 
-Since there are hard-coded locations for where the input and output goes, you will need to download the program you a location you have absolute rights over such as for example home folder.
+Since there are hard-coded locations for where the input and output goes, you will need to download the program to a location you have absolute rights over such as for example home folder.
 
 Download:
 
@@ -52,7 +52,7 @@ Your are now ready to to run the program. I recommend creating a script in the p
 
     /home/username/programs/nsegata-phylophlan-f2d78771d71d/phylophlan.py -i -t job_name --nproc $NSLOTS`
 
-Just modify the path and flags and job name to your needs.
+Just modify the path and flags and job name to your needs. The report file will be located in the phylophlan directory named `stdout.txt`
 
 To run the analysis you have specified in this file on for example, node0 using 16 cores, do:
 
