@@ -1,6 +1,6 @@
 PhyloPhlAn is a program that can be used to generate bacterial phylogenetic trees out of your genomes. It includes a large number of bacterial genomes by default which you can add to with your own sequences or create a new tree using only your own sequences. Unfortunately, its design is somewhat user unfriendly, requiring some messing around for it to work the way you want.
 
-The official wiki, where you can find explanations of the flags etc., is availible at:
+The official wiki, where you can find explanations of the flags etc., is available at:
 
     https://bitbucket.org/nsegata/phylophlan/wiki/Home
 
