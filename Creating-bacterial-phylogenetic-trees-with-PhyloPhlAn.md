@@ -30,3 +30,8 @@ You should now have all the dependencies sorted.
 
 If the genome you want to put into a tree is in fasta DNA format, you need to convert it into a multi-sequence amino acid format (.faa). This can be done with prodigal:
 
+    prodigal -i <genome.fasta> -a <genome.faa>
+
+Then, you need to put your `genome.faa` the input directory in the phylophlan installation directory. If you have several genomes, just put them in the same place. It should look something like this:
+
+    ~/phylophlan/input/job_name/genome.faa
