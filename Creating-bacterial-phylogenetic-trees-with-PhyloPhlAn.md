@@ -40,7 +40,7 @@ Then, you need to put your `genome.faa` the input directory in the phylophlan in
 
     ~/phylophlan/input/job_name/genome.faa
 
-Your are now ready to to run the program. I recommend creating a script in the phylophlan directory which gives an error report text file if something goes wrong during the run. To do this, go to the directory and do `vim phylophlan.sge`. Inside this file, paste something that looks like this:
+Your are now ready to to run the program. I recommend creating a script in the phylophlan directory which gives an error report text file if something goes wrong during the run. To do this, go to the phylophlan directory and do `vim phylophlan.sge`. Inside this file, paste something that looks like this:
 
     #!/bin/bash
 
@@ -62,7 +62,7 @@ Your resultsing newick tree file will be located in the `output/job_name` folder
 
     IFS=$'\n'; for r in `cat /home/username/programs/data/ppafull.tax.txt`; do id=`echo ${r} | cut -f1`; tax=`echo ${r} | cut -f2`; sed -i "s/${id}/${id}_${tax}/g" /home/username/programs/nsegata-phylophlan-f2d78771d71d/output/job_name/genome.tree.int.nwk; done; unset IFS
 
-There! Now your tree should contain the full taxonimical names for all tree tips. You can view this tree with your favourite tree-viewer software.
+There! Now your tree should contain the full taxonimical names for all tree tips. You can view this tree with your favourite tree-viewer software (ex. FigTree or TreeGraph 2).
 
 If there is anything you wish to add or modify on this page, feel free to do so.
 /Alvar
