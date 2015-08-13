@@ -1,3 +1,5 @@
+Edit: We made a script to automate this whole process. It is available [here](https://github.com/alvaralmstedt/shell_scripts/blob/master/mapping_filtering.sh).
+
 First, make sure you have mapped your reads against a reference sequence(s). To find you how to do this with bowtie2, you can look [here](https://github.com/alvaralmstedt/Tutorials/wiki/Bowtie2-mapping). Make sure you run the mapping without the `--no-unal` flag (if you use bowtie2), as you need the unaligned reads present in the sam file.
 
 When you have your sam/bam files, they need to be separated into two; one with the mapped reads and one with the unmapped reads. To do this, use the following two commands:
