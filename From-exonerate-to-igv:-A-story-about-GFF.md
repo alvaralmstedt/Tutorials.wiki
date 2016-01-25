@@ -38,7 +38,7 @@ To do that, you need to download the [process_exonerate_gff3.pl](https://github.
 
 Note: Input all your exonerate output files (ex 1...8 if you chunked it 8 times). `-gf 2` specifies GFF version 2. Omit if you want GFF version 3.
 
-Now you have your output in GFF format. There may be a problem if you used forward and reverse reads as your queries however: The ID:s in the GFF file end with /1 or /2 depending on whethere it came from the reverse or forward read file. We can fix this pretty quickly however by dividing the GFF file into two, one that contains the forward reads and one that contains the reverse reads. The ID:s need to be the same for igv to realise theyre the same, however:
+Now you have your output in GFF format. There may be a problem if you used forward and reverse reads as your queries however: The ID:s in the GFF file end with /1 or /2 depending on whether it came from the reverse or forward read file. We can fix this pretty quickly however by dividing the GFF file into two, one that contains the forward reads and one that contains the reverse reads. The ID:s need to be the same for igv to realise theyre the same, however:
 
 To get forward reads:
 
