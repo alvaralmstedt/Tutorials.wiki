@@ -30,4 +30,6 @@ Then, we run exonerate on our datasets of interest, in our case we use the RNA r
     echo "All done at:"
     date
 
-An explanation on what all this means seems to be in order: Even though this looks like 8 different commands, we are actually just chunking the target file into 8 separate chunks so that it can run in parallel which is faster
+An explanation on what all this means seems to be in order: Even though this looks like 8 different commands, we are actually just chunking the target file into 8 separate chunks so that it can run in parallel which is faster. This is specified though using `--targetchunkid <chunknumber>` and `--targetchunktotal <totalchunks>`. You can also chunk the queries by using `--querychunkid` and `--querychunktotal`. If you have relatively small files to analyse, it will be easier to just run exonerate on one processor as a single command. Don't chunk anything in that case. `-m est2genome` is the alignment model we'll be using (there are many others which can be found [here](http://www.ebi.ac.uk/about/vertebrate-genomics/software/exonerate-manual)). `--showtargetgff yes` includes a GFF dump in the output; important for what we want. `--showalignment no` disables showing a human-readable alignment in the output file. We do this to make the output file a bit smaller. `--ryo ">%qi length=%ql alnlen=%qal\n>%ti length=%tl alnlen=%tal\n"` is the "roll your own output" modifier. This will format the output in a way that enables the use of a third party script to convert the output into a "clean" GFF file.
+
+N
